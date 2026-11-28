@@ -41,12 +41,17 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/artisan-blends/namib-dream/</loc>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/capsules/namib-dream-cap/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/capsules/namib-dream-cap/</loc>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/brazil-chapadao/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/artisan-blends/namib-dream/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -61,17 +66,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/brazil-chapadao/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://2beardscoffee.com.na/content/coffee-selection/capsules/synergy-cap/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/brazil-pulped-natural/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -81,32 +76,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/ethiopia-guji/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/ethiopia-hambela/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/guatemala-tres-marias/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/colombia-antioquia/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/nicaragua-hg/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/honduras-las-nubes/</loc>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/brazil-irmas-pereira/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -116,12 +86,32 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/colombia-antioquia/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/ethiopia-hambela/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/brazil-pulped-natural/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/ethiopia-guji/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/rwanda-isimbi/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/brazil-irmas-pereira/</loc>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/honduras-las-nubes/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -131,12 +121,22 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/uganda-white-nile/</loc>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/guatemala-tres-marias/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/uganda-sipi-falls/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/uganda-white-nile/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://2beardscoffee.com.na/content/coffee-selection/single-origin/nicaragua-hg/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
